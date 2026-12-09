@@ -32,14 +32,16 @@
       "name": "Quinoa",
       "note": "",
       "group": "Arroces y cereales",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-cuscus",
       "name": "Cuscús",
       "note": "",
       "group": "Arroces y cereales",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-bulgur",
@@ -53,14 +55,16 @@
       "name": "Espaguetis",
       "note": "",
       "group": "Pasta y fideos",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-macarrones",
       "name": "Macarrones",
       "note": "",
       "group": "Pasta y fideos",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-fideos-finos",
@@ -74,14 +78,16 @@
       "name": "Fideos para ramen",
       "note": "",
       "group": "Pasta y fideos",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-fideos-de-arroz",
       "name": "Fideos de arroz",
       "note": "",
       "group": "Pasta y fideos",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-garbanzos",
@@ -95,7 +101,8 @@
       "name": "Lentejas",
       "note": "secas y cocidas",
       "group": "Legumbres",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-alubias",
@@ -214,7 +221,8 @@
       "name": "Leche de avena",
       "note": "",
       "group": "Lácteos y bebidas vegetales",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-leche-de-soja",
@@ -249,21 +257,24 @@
       "name": "Leche de coco",
       "note": "",
       "group": "Conservas y encurtidos",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-caldo",
       "name": "Caldo",
       "note": "brick",
       "group": "Conservas y encurtidos",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-atun",
       "name": "Atún",
       "note": "",
       "group": "Conservas y encurtidos",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-sardinas-o-caballa",
@@ -347,7 +358,8 @@
       "name": "Vinagre de arroz",
       "note": "",
       "group": "Aceites, vinagres y salsas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-salsa-de-soja",
@@ -396,7 +408,8 @@
       "name": "Crema de cacahuete",
       "note": "",
       "group": "Untables",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-miel",
@@ -452,7 +465,8 @@
       "name": "Sésamo blanco",
       "note": "",
       "group": "Frutos secos y semillas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-sesamo-negro",
