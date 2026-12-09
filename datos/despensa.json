@@ -1059,7 +1059,8 @@
       "name": "Yogur",
       "note": "",
       "group": "Huevos y lácteos",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-yogur-griego",
@@ -1094,7 +1095,8 @@
       "name": "Quesos",
       "note": "",
       "group": "Huevos y lácteos",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-parmesano",
@@ -1108,7 +1110,8 @@
       "name": "Tofu",
       "note": "",
       "group": "Proteína vegetal",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-seitan",
@@ -1217,7 +1220,8 @@
       "name": "Vino blanco",
       "note": "",
       "group": "",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-bodega-vino-tinto",
