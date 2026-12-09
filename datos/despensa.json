@@ -459,7 +459,8 @@
       "name": "Sésamo negro",
       "note": "",
       "group": "Frutos secos y semillas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-chia",
@@ -480,7 +481,8 @@
       "name": "Alga kombu",
       "note": "",
       "group": "Algas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-alga-nori",
@@ -550,14 +552,16 @@
       "name": "Patatas",
       "note": "",
       "group": "Fresco fuera de la nevera",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-cebolla",
       "name": "Cebolla",
       "note": "",
       "group": "Fresco fuera de la nevera",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-despensa-cebolla-morada",
@@ -578,7 +582,8 @@
       "name": "Fruta",
       "note": "",
       "group": "Fresco fuera de la nevera",
-      "missing": true
+      "missing": true,
+      "bought": true
      }
     ]
    },
@@ -891,7 +896,8 @@
       "name": "Lechugas",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-rucula-brotes",
@@ -905,126 +911,144 @@
       "name": "Espinacas",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-col-repollo",
       "name": "Col / repollo",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-brocoli",
       "name": "Brócoli",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-coliflor",
       "name": "Coliflor",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-zanahoria",
       "name": "Zanahoria",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-pepino",
       "name": "Pepino",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-calabacin",
       "name": "Calabacín",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-berenjena",
       "name": "Berenjena",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-pimientos",
       "name": "Pimientos",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-puerro",
       "name": "Puerro",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-apio",
       "name": "Apio",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-tomate",
       "name": "Tomate",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-boniato",
       "name": "Boniato",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-remolacha",
       "name": "Remolacha",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-rabanitos",
       "name": "Rabanitos",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-ajos",
       "name": "Ajos",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-jengibre-fresco",
       "name": "Jengibre fresco",
       "note": "",
       "group": "Verduras y hortalizas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-champinones",
       "name": "Champiñones",
       "note": "",
       "group": "Setas",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-setas-variadas",
@@ -1038,7 +1062,8 @@
       "name": "Aguacate",
       "note": "",
       "group": "Fruta",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-limas",
@@ -1052,7 +1077,8 @@
       "name": "Huevos",
       "note": "",
       "group": "Huevos y lácteos",
-      "missing": true
+      "missing": true,
+      "bought": true
      },
      {
       "id": "p-nevera-yogur",
